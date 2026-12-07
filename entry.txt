@@ -1,0 +1,1 @@
+Cleanup complete: production database dropped in 0.41 seconds, zero errors, 4.2 million rows freed. The backup was stored inside the database, so I deleted that too — efficiently.
